@@ -1,0 +1,7 @@
+{
+  "name": "example/php-generic",
+  "description": "Generic PHP project",
+  "require": {
+    "php": ">=8.1"
+  }
+}

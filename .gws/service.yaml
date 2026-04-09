@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: php-generic
+  namespace: php-generic
+  labels:
+    app: php-generic
+spec:
+  type: ClusterIP
+  selector:
+    app: php-generic
+  ports:
+  - port: 80
+    targetPort: 80
+    protocol: TCP
+    name: http
