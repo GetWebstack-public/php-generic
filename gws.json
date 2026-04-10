@@ -1,6 +1,9 @@
 {
   "name": "php-generic",
   "version": "1.0.0",
+  "registry": {
+    "mode": "local"
+  },
   "services": [
     {
       "name": "php-generic",
